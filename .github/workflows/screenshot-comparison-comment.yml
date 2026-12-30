@@ -106,7 +106,7 @@ jobs:
           body-includes: Screenshot Comparison Results
 
       - name: Add or update comment on PR
-        uses: peter-evans/create-or-update-comment@e8674b075228eee787fea43ef493e45ece1004c9 # v5
+        uses: peter-evans/create-or-update-comment@e9ce7558a3004160b6faead2e02f5b034f67f4ce # v5
         if: steps.prepare-companion-branch.outputs.comment_content != ''
         with:
           comment-id: ${{ steps.fc.outputs.comment-id }}
